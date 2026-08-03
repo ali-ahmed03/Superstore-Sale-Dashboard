@@ -43,3 +43,8 @@ Built an interactive sales dashboard in Microsoft Excel using the Superstore Sal
 - Data Visualization
 - Dashboard Design
 - Business Analysis
+
+## Dataset Used
+
+-Superstore Sales Dataset on Kaggle used under GPL 2 license.
+Source: https://www.kaggle.com/datasets/rohitsahoo/sales-forecasting
